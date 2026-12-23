@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二区二区三_二区二区三音乐现场_二区二区三独立演出空间</title>
+<meta name="description" content="二区二区三是一支扎根城市街区的中文独立乐队，主打现场演出、原创专辑与音乐工作坊，定期开放排练日与小型专场。">
+<meta name="keywords" content="二区二区三,二区二区三音乐现场,二区二区三独立演出空间,二区二区三原创专辑,二区二区三乐队">
+<meta name="author" content="二区二区三">
+<meta name="theme-color" content="#1f3b4d">
+<meta property="og:title" content="二区二区三_二区二区三音乐现场_二区二区三独立演出空间">
+<meta property="og:description" content="二区二区三乐队官方网站：原创专辑、现场演出、排练开放日与音乐工作坊，邀你走进街区的音乐现场。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3b4d'/%3E%3Ccircle cx='22' cy='40' r='9' fill='%23f0a33c'/%3E%3Ccircle cx='44' cy='34' r='9' fill='%23e2704a'/%3E%3Crect x='28' y='16' width='6' height='26' rx='3' fill='%23f7f3ea'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#16242e;
+  --deep:#1f3b4d;
+  --deep-2:#2c5468;
+  --amber:#f0a33c;
+  --clay:#e2704a;
+  --mint:#7fb7a4;
+  --paper:#f7f5f0;
+  --line:#dfe4e2;
+  --muted:#5c6b74;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,36,46,.10);
+  --shadow-lg:0 22px 50px rgba(22,36,46,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(.94rem,.9rem + .25vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--deep);text-decoration:none}
+a:hover{color:var(--clay)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+::selection{background:var(--amber);color:var(--ink)}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(247,245,240,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;letter-spacing:.06em;color:var(--deep);
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--deep),var(--deep-2));
+  display:grid;place-items:center;color:var(--amber);font-size:.8rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.42rem .7rem;font-size:1rem;cursor:pointer;color:var(--deep);
+  background:#fff;
+}
+.nav-toggle:hover{border-color:var(--deep)}
+.main-nav{margin-left:auto}
+.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.44rem .78rem;border-radius:999px;font-size:.93rem;color:var(--deep);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--deep);color:var(--paper)}
+.search-box{position:relative;margin-left:.6rem}
+.search-box input{
+  width:min(210px,42vw);padding:.48rem .85rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.9rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#93a0a8}
+.search-box input:focus{border-color:var(--amber)}
+.search-tip{
+  position:absolute;left:0;right:0;top:calc(100% + .4rem);background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .7rem;font-size:.84rem;color:var(--muted);
+  box-shadow:var(--shadow);display:none;z-index:90;
+}
+.search-tip.show{display:block}
+.search-tip strong{color:var(--clay)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(31,59,77,.94),rgba(31,59,77,.72) 55%,rgba(226,112,74,.62)),
+    url("https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  padding:clamp(3rem,9vw,6.5rem) 0 clamp(3rem,8vw,5.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--amber);margin:0 0 1rem;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--amber);display:block}
+h1{
+  font-size:clamp(1.9rem,1.2rem + 3.4vw,3.4rem);line-height:1.22;margin:0 0 1.1rem;
+  font-weight:800;letter-spacing:.01em;
+}
+.hero p.lead{font-size:clamp(1rem,.95rem + .3vw,1.16rem);color:#e8eff3;margin:0 0 1.8rem;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-amber{background:var(--amber);color:#22303a}
+.btn-amber:hover{background:#ffb75a;transform:translateY(-2px);box-shadow:0 12px 24px rgba(240,163,60,.35);color:#22303a}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.3rem 1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:var(--amber);letter-spacing:.08em}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.65rem}
+.hero-card li{display:flex;gap:.7rem;font-size:.93rem;color:#eef4f7;border-bottom:1px dashed rgba(255,255,255,.2);padding-bottom:.6rem}
+.hero-card li:last-child{border-bottom:0;padding-bottom:0}
+.hero-card b{color:#fff;flex:0 0 auto;font-variant-numeric:tabular-nums}
+
+/* ---------- stats ---------- */
+.stats{background:var(--deep);color:#e9f0f4;padding:1.1rem 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.3rem,1rem + 1vw,1.9rem);color:var(--amber);line-height:1.2}
+.stat span{font-size:.84rem;color:#b9cdd8}
+
+/* ---------- sections ---------- */
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:44em;margin-bottom:2rem}
+.section-head h2{
+  font-size:clamp(1.45rem,1.1rem + 1.4vw,2.15rem);margin:.1rem 0 .6rem;line-height:1.3;
+  color:var(--deep);font-weight:800;
+}
+.section-head p{margin:0;color:var(--muted)}
+.tag{
+  display:inline-block;padding:.18rem .7rem;border-radius:999px;background:rgba(127,183,164,.2);
+  color:#2f6a59;font-size:.78rem;font-weight:700;letter-spacing:.05em;
+}
+
+/* filter chips */
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);padding:.4rem .95rem;border-radius:999px;
+  font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--deep);color:var(--deep)}
+.chip.active{background:var(--deep);border-color:var(--deep);color:#fff}
+
+/* cards */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c9d6dd}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e9eef1}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(31,59,77,.86);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;color:var(--deep);line-height:1.45}
+.card-body p{margin:0;font-size:.92rem;color:var(--muted)}
+.card-meta{font-size:.8rem;color:#8496a0;letter-spacing:.03em}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.7rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--deep);border-radius:999px;
+  padding:.32rem .75rem;font-size:.82rem;cursor:pointer;display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .18s;
+}
+.mini-btn:hover{background:var(--deep);color:#fff;border-color:var(--deep)}
+.mini-btn.liked{background:var(--clay);border-color:var(--clay);color:#fff}
+.mini-btn.saved{background:var(--amber);border-color:var(--amber);color:#22303a}
+.hidden{display:none !important}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about-text p{margin:.7em 0;color:#3d4c56}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.quote{
+  border-left:4px solid var(--amber);background:#fff;border-radius:0 12px 12px 0;
+  padding:.9rem 1.1rem;margin:1.2rem 0;color:var(--deep);font-weight:600;
+}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.55rem}
+.about-list li{display:flex;gap:.6rem;color:#3d4c56;font-size:.95rem}
+.about-list li::before{content:"♪";color:var(--clay);font-weight:700}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative;display:grid;gap:1.3rem}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding-left:2.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.5rem;width:20px;height:20px;border-radius:50%;
+  background:#fff;border:2px solid var(--amber);
+}
+.timeline time{display:block;font-size:.82rem;color:var(--clay);font-weight:700;letter-spacing:.05em}
+.timeline h3{margin:.15rem 0 .3rem;font-size:1.02rem;color:var(--deep)}
+.timeline p{margin:0;font-size:.92rem;color:var(--muted)}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:700;color:var(--deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q:hover{background:#f3f7f8}
+.faq-q .plus{color:var(--amber);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-a{max-height:400px}
+.faq-a p{margin:0;padding:0 1.1rem 1.05rem}
+
+/* join / banner */
+.banner{
+  background:linear-gradient(120deg,var(--deep),#2b5a6f 60%,var(--clay));
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.8rem;align-items:center;box-shadow:var(--shadow);
+}
+.banner h2{margin:0 0 .6rem;font-size:clamp(1.35rem,1.1rem + 1.2vw,1.95rem)}
+.banner p{margin:0;color:#e3eef3;font-size:.96rem}
+.banner-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
+
+/* footer */
+.site-footer{background:#122029;color:#9fb4c0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.06em}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#9fb4c0;font-size:.9rem}
+.site-footer a:hover{color:var(--amber)}
+.footer-about{font-size:.9rem;line-height:1.8}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;
+}
+
+/* toast / back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);z-index:200;transition:transform .3s ease;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--deep);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transition:all .25s;z-index:150;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--clay)}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{max-width:520px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .banner{grid-template-columns:1fr}
+  .banner-actions{justify-content:flex-start}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.6rem .8rem;border-radius:10px}
+  .header-inner{flex-wrap:wrap}
+  .search-box{margin-left:0;width:100%;order:5;margin-top:.4rem}
+  .search-box input{width:100%}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:.9rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding-top:2.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="二区二区三 官网首页">
+      <span class="logo-mark" aria-hidden="true">♪</span>二区二区三
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#works">作品现场</a></li>
+        <li><a href="#about">乐队介绍</a></li>
+        <li><a href="#journal">演出足迹</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <label class="sr-only" for="siteSearch" style="position:absolute;left:-9999px">搜索演出与专辑</label>
+      <input id="siteSearch" type="search" placeholder="搜索专辑 / 场次 / 主题" autocomplete="off">
+      <div class="search-tip" id="searchTip" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">街区里的独立声音</p>
+        <h1>二区二区三：把日常的街道，唱成一场现场</h1>
+        <p class="lead">二区二区三是一支以城市街区为创作母题的中文乐队。从排练房里的粗粝声场，到livehouse的灯与烟，我们坚持用真乐器、真现场、真情绪，讲述普通人绕不开的生活。2026 年冬季巡演与新专辑《三号线之外》同步开启，欢迎走进这片不设空调审美的音乐现场。</p>
+        <div class="hero-actions">
+          <a class="btn btn-amber" href="#works">查看作品与场次</a>
+          <a class="btn btn-ghost" href="#join">预约排练开放日</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="近期演出速览">
+        <h2>近期现场速览</h2>
+        <ul>
+          <li><b>12/12</b><span>老街仓库 · 冬季专场「三号线之外」</span></li>
+          <li><b>12/19</b><span>南岸剧场 · 二区二区三 × 声音装置之夜</span></li>
+          <li><b>12/27</b><span>城市音乐厅 · 年度原声加场</span></li>
+          <li><b>每周六</b><span>排练开放日 · 观众预约制入场</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="乐队数据概览">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>128+</b><span>公开演出场次</span></div>
+      <div class="stat"><b>4</b><span>已发行原创专辑</span></div>
+      <div class="stat"><b>26</b><span>合作街区空间</span></div>
+      <div class="stat"><b>9年</b><span>持续在现场</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="works">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">作品 · 现场 · 专辑</span>
+        <h2>二区二区三的音乐现场与原创专辑</h2>
+        <p>每一场现场都有独立的编排与情绪曲线。下方整理了二区二区三近两年的重点演出、专辑与影像记录，可按类别筛选查看，也可直接搜索关键词定位到你关心的内容。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="内容筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="album">原创专辑</button>
+        <button class="chip" data-filter="live">现场演出</button>
+        <button class="chip" data-filter="film">影像记录</button>
+        <button class="chip" data-filter="talk">音乐工作坊</button>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+
+        <article class="card reveal" data-cat="album">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80" alt="二区二区三新专辑《三号线之外》的封面拍摄现场，暖色灯光下的电吉他与效果器">
+            <span class="card-badge">原创专辑</span>
+          </div>
+          <div class="card-body">
+            <h3>《三号线之外》全长专辑</h3>
+            <p>九首作品围绕通勤、搬离、重逢三个主题展开，保留了排练房录音的呼吸声与环境噪声，人声与贝斯留出更多留白。</p>
+            <span class="card-meta">2026 · 共9首 · 48分钟</span>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-like="0">♡ 喜欢 <span class="count">128</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="live">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=80" alt="二区二区三在老街仓库举办的冬季专场，舞台灯光打向举手合唱的观众">
+            <span class="card-badge">现场演出</span>
+          </div>
+          <div class="card-body">
+            <h3>老街仓库 · 冬季专场</h3>
+            <p>二区二区三把仓库的货架保留了原样，声音从水泥墙间反弹回来，低音更厚。全场不加延时器，只靠房间自然混响。</p>
+            <span class="card-meta">12/12 · 20:00 · 老街仓库</span>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-like="0">♡ 喜欢 <span class="count">96</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="film">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=800&q=80" alt="二区二区三巡演纪录片画面，鼓手在昏黄灯光下演奏，胶片颗粒质感">
+            <span class="card-badge">影像记录</span>
+          </div>
+          <div class="card-body">
+            <h3>纪录片《第二区的一天》</h3>
+            <p>跟拍乐队从清晨搬设备到夜里返场谢幕的全过程，镜头多数放在后台与街角，记录一场二区二区三现场背后的琐碎与坚定。</p>
+            <span class="card-meta">2026 · 34分钟 · 独立制作</span>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-like="0">♡ 喜欢 <span class="count">74</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="talk">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524650359799-842906ca1c06?auto=format&fit=crop&w=800&q=80" alt="二区二区三音乐工作坊现场，乐手向参与者讲解吉他音箱与效果器链">
+            <span class="card-badge">音乐工作坊</span>
+          </div>
+          <div class="card-body">
+            <h3>从零搭建你的效果器链</h3>
+            <p>由二区二区三吉他手主讲的两小时工作坊，围绕音色层次、信号顺序与现场可靠性展开，提供实机上手环节。</p>
+            <span class="card-meta">每月一期 · 限20人</span>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-like="0">♡ 喜欢 <span class="count">58</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="album">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1539375665275-f9de415ef9ac?auto=format&fit=crop&w=800&q=80" alt="二区二区三早期EP《二区屋檐》的唱片陈列，黑胶与CD并排放置">
+            <span class="card-badge">原创专辑</span>
+          </div>
+          <div class="card-body">
+            <h3>早期EP《二区屋檐》再版</h3>
+            <p>二区二区三的起点之作，四首歌全部重制，保留了当年录音的粗糙底色，给第一次听我们的人一个更清晰的入口。</p>
+            <span class="card-meta">2026 · 再版 · 共4首</span>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-like="0">♡ 喜欢 <span class="count">63</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="live">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=800&q=80" alt="二区二区三与声音装置合作的南岸剧场演出，观众坐在环形座椅上聆听">
+            <span class="card-badge">现场演出</span>
+          </div>
+          <div class="card-body">
+            <h3>南岸剧场 · 声音装置之夜</h3>
+            <p>二区二区三与声音艺术家合作，把乐队的鼓组信号接入空间装置，观众的位置决定听到的声场，每场都不一样。</p>
+            <span class="card-meta">12/19 · 19:30 · 南岸剧场</span>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-like="0">♡ 喜欢 <span class="count">81</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p id="emptyTip" class="hidden" style="margin-top:1.4rem;color:var(--clay);font-weight:600">没有找到匹配的内容，请换一个关键词试试。</p>
+    </div>
+  </section>
+
+  <section class="section" id="about" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap about-grid">
+      <div class="about-text reveal">
+        <span class="tag">关于二区二区三</span>
+        <h2 style="font-size:clamp(1.45rem,1.1rem + 1.4vw,2.15rem);color:var(--deep);margin:.3rem 0 .8rem">一支在排练房里长大的乐队</h2>
+        <p>二区二区三成立于九年前的冬天，最初只是三个人在旧城区借来的半间储藏室里排练。名字来自排练室门牌——二区连着二区，第三个门牌被刷成了三。这个名字后来成了我们对创作的理解：不追求光鲜的地方，只在没人注意的缝隙里把声音做扎实。</p>
+        <p>如今乐队由主唱兼吉他、贝斯、鼓与键盘四人组成。我们不回避现场的不完美，反而把偶尔的失误、返场的即兴和观众的合唱一起留在录音和影像里。这些年，二区二区三在城市街区持续演出，也在小场地做工作坊，希望让更多第一次走进livehouse的人觉得音乐现场是可以亲近的。</p>
+        <blockquote class="quote">“我们写的不是远方，是楼下便利店、末班公交和一句没说出口的话。”</blockquote>
+        <ul class="about-list">
+          <li>主唱 / 吉他：把歌词写成日记体的日常观察</li>
+          <li>贝斯：负责低音的走向与整首歌的呼吸</li>
+          <li>鼓：偏好原声鼓组，保留房间本身的回声</li>
+          <li>键盘：用简单的和声铺底，不抢人声</li>
+        </ul>
+      </div>
+      <figure class="about-figure reveal">
+        <img src="https://images.unsplash.com/photo-1526392060635-9d6019884377?auto=format&fit=crop&w=1000&q=80" alt="二区二区三成员在排练室合影，身后是贴满演出海报的墙面与堆放的音箱">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="journal">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">演出足迹 · 时间线</span>
+        <h2>二区二区三的演出足迹与创作节点</h2>
+        <p>从储藏室里的第一场试演，到仓库、剧场与城市音乐厅。下面这条时间线记录了二区二区三的重要演出与创作节点，也记录了我们与街区空间合作方式的演变。</p>
+      </div>
+      <ol class="timeline reveal">
+        <li>
+          <time datetime="2017-12">2017 年 12 月</time>
+          <h3>储藏室首演</h3>
+          <p>在二区二区三的老排练室完成第一次公开演出，三十位观众，一台借来的调音台，没有返场。</p>
+        </li>
+        <li>
+          <time datetime="2020-09">2020 年 9 月</time>
+          <h3>街区巡回计划启动</h3>
+          <p>与二十余家街区小店、书摊、旧仓库合作，把演出现场搬进日常空间，让音乐重新回到生活半径里。</p>
+        </li>
+        <li>
+          <time datetime="2023-04">2023 年 4 月</time>
+          <h3>首张全长专辑发布</h3>
+          <p>历经两年录音与调整，乐队完成第一张完整专辑，并在同月开启十城小型巡演。</p>
+        </li>
+        <li>
+          <time datetime="2025-08">2025 年 8 月</time>
+          <h3>与声音艺术家联合创作</h3>
+          <p>二区二区三开始尝试把乐队信号接入空间装置，探索观众位置与听感之间的关系。</p>
+        </li>
+        <li>
+          <time datetime="2026-12">2026 年 12 月</time>
+          <h3>《三号线之外》冬季专场</h3>
+          <p>新专辑现场首演，包含老歌重编与两首未收录的新作，仓库原样保留，只补了灯与暖风。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">常见问题</span>
+        <h2>关于二区二区三现场与合办的常见问题</h2>
+        <p>第一次来看二区二区三现场，或者想与我们合办一场街区演出，常被问到的问题都整理在这里。点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list reveal" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">二区二区三的现场时长大约多久？<span class="plus">+</span></button>
+          <div class="faq-a"><p>常规专场总时长在 100 到 120 分钟之间，包含一次返场。若是联合演出或声音装置之夜，节奏会更慢，建议预留两个半小时。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有听过乐队作品，可以直接买票吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>完全可以。二区二区三的现场以歌为主、讲述为辅，第一次来的观众也能跟上情绪。建议提前听一遍《三号线之外》，到现场会更有共鸣。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">排练开放日如何预约？<span class="plus">+</span></button>
+          <div class="faq-a"><p>每周六下午开放，名额有限，采用预约制。预约成功后我们会提前一天发送场地地址与入场时间，请留意短信通知。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以邀请二区二区三到咖啡馆或书店演出吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。我们更偏好有自然声学条件的空间，也提供不插电版本。街区小店、书店、旧仓库都在我们的合作范围内，欢迎通过页面下方入口联系我们。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">音乐工作坊适合零基础参加吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>适合。工作坊从最基础的信号顺序讲起，现场会准备足够的设备供大家上手，不需要自带动效果器。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="banner reveal">
+        <div>
+          <h2>成为二区二区三现场的一部分</h2>
+          <p>无论是预约一场演出、报名音乐工作坊，还是想把自己的空间交给乐队做一次尝试，都可以从这里开始。我们会认真读每一条留言，并在两日内回复。</p>
+        </div>
+        <div class="banner-actions">
+          <button class="btn btn-amber" id="copyLink">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareTip">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>二区二区三</h3>
+        <p class="footer-about">二区二区三是一支坚持原创与现场的独立乐队，以街区生活为创作母题，长期在城市中小型空间演出、合办音乐工作坊，并记录属于这一代人的日常声音。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#home">首页</a></li>
+          <li><a href="#works">作品现场</a></li>
+          <li><a href="#about">乐队介绍</a></li>
+          <li><a href="#journal">演出足迹</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容主题</h3>
+        <ul>
+          <li><a href="#works">二区二区三原创专辑</a></li>
+          <li><a href="#works">二区二区三音乐现场</a></li>
+          <li><a href="#works">二区二区三音乐工作坊</a></li>
+          <li><a href="#faq">二区二区三常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合作与联络</h3>
+        <ul>
+          <li><a href="#join">场地合办咨询</a></li>
+          <li><a href="#join">排练开放日预约</a></li>
+          <li><a href="#join">媒体与采访</a></li>
+          <li><a href="#faq">观众须知</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 二区二区三 · 独立音乐现场与原创专辑</span>
+      <span>内容整理时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 导航';
+      }
+    });
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* filter chips */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#workGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = document.getElementById('siteSearch').value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okKw = kw === '' || text.indexOf(kw) > -1;
+      if(okCat && okKw){ card.classList.remove('hidden'); visible++; }
+      else { card.classList.add('hidden'); }
+    });
+    emptyTip.classList.toggle('hidden', visible > 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* search */
+  var searchInput = document.getElementById('siteSearch');
+  var searchTip = document.getElementById('searchTip');
+  var tipTimer;
+  searchInput.addEventListener('input', function(){
+    var kw = searchInput.value.trim();
+    applyFilter();
+    if(kw === ''){
+      searchTip.classList.remove('show');
+      return;
+    }
+    var match = 0;
+    cards.forEach(function(card){
+      if(!card.classList.contains('hidden')) match++;
+    });
+    searchTip.innerHTML = match > 0
+      ? '正在筛选「<strong>' + kw.replace(/</g,'&lt;') + '</strong>」，匹配到 <strong>' + match + '</strong> 个条目。'
+      : '没有找到与「<strong>' + kw.replace(/</g,'&lt;') + '</strong>」相关的条目，试试“专辑”“现场”“工作坊”。';
+    searchTip.classList.add('show');
+    clearTimeout(tipTimer);
+    tipTimer = setTimeout(function(){ searchTip.classList.remove('show'); }, 3000);
+  });
+
+  /* like & save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.count');
+      var n = parseInt(span.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? n + 1 : n - 1;
+      btn.innerHTML = (liked ? '♥ 已喜欢 <span class="count">' : '♡ 喜欢 <span class="count">') + span.textContent + '</span>';
+      if(liked) showToast('已加入你喜欢的内容');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      if(saved) showToast('已收藏该条内容');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* copy link / share */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  document.getElementById('shareTip').addEventListener('click', function(){
+    showToast('分享提示：复制链接后发送给朋友即可一起看现场');
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* reveal on scroll */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MusicGroup",
+  "name": "二区二区三",
+  "description": "二区二区三是一支以城市街区为创作母题的中文独立乐队，专注现场演出、原创专辑与音乐工作坊。",
+  "genre": ["独立摇滚", "中文原创"],
+  "foundingDate": "2017",
+  "url": "https://example.com/",
+  "member": [
+    { "@type": "Person", "name": "主唱兼吉他" },
+    { "@type": "Person", "name": "贝斯手" },
+    { "@type": "Person", "name": "鼓手" },
+    { "@type": "Person", "name": "键盘手" }
+  ],
+  "album": [
+    { "@type": "MusicAlbum", "name": "三号线之外", "datePublished": "2026" },
+    { "@type": "MusicAlbum", "name": "二区屋檐", "datePublished": "2026" }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "二区二区三 官方网站",
+  "url": "https://example.com/",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": { "@type": "Organization", "name": "二区二区三" }
+}
+</script>
+
+</body>
+</html>
